@@ -1,0 +1,43 @@
+<?php
+class Usuario
+{
+    private ?int $id;
+    private string $nome;
+    private string $email;
+    private string $senha;
+    private string $token;
+    private string $tipo;
+
+public function __construct(?int $id,$nome,$email,$senha,$token,$tipo){
+$this->id = $id;
+$this->nome = $nome;
+$this->email = $email;
+$this->senha = $senha;
+$this->token = $token;
+$this->tipo = $tipo;
+
+}
+//get
+public function getId(){
+    return $this->id;
+}
+public function getNome(){
+    return $this->nome;
+}
+public function getEmail(){
+    return $this->email;
+}
+public function getSenha(){
+    return $this->senha;
+}
+public function getToken(){
+    return $this->token;
+}
+public function getTipo(){
+    return $this->tipo;
+}
+
+
+    
+}
+
